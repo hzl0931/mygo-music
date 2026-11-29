@@ -7,6 +7,18 @@ is intentionally unused; the implementation is here.
 
 See `AGENTS.md` for the project's general test rules.
 
+## Maintaining this file
+
+Act as the owner and long-term maintainer of this repo (and of
+`../mygo-furigana-plugin`).
+
+- Keep this root `CLAUDE.md` current: project context, status/progress, plans,
+  build quirks, and documentation drift.
+- The code is the source of truth. When docs conflict with it, follow the
+  code's existing conventions.
+- Report **every** doc↔code inconsistency in the final reply rather than
+  silently fixing it.
+
 ## Status
 
 - `personal` is the base branch, holding the furigana work (commit 6510257),
