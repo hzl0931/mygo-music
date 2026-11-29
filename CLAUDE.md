@@ -22,21 +22,26 @@ Act as the owner and long-term maintainer of this repo (and of
 ## Status
 
 - `personal` is the base branch, holding the furigana work (commit 6510257),
-  then merged with `upstream/main` 0.1.25 (merge commit 7ebbf49, 2026-11-15).
+  then merged with `upstream/main` 0.1.25 (merge commit 7ebbf49, 2026-11-15)
+  and 0.1.26 (merge commit 08a5fb1, 2026-11-29).
 - `go build ./...` and `go test ./internal/...` pass, except the upstream
   `TestPrevSkipsBack` below.
 - Japanese lyrics are now set in the app's Chinese font family, matching the
   Chinese and English lyrics; see “Ruby layout”.
-- Test build version: `mygo.config.ts` → `0.1.25-furigana.1` (semver prerelease).
+- Test build version: `mygo.config.ts` → `0.1.26-furigana.1` (semver prerelease).
   The app's plugin version parser treats this as non-numeric and skips
   `minAppVersion` checks, which is fine for a local fork.
 - Upstream 0.1.25 adds vinyl/cassette Now Playing players; its rewritten
   cover layout (`npCoverTop`, `over-cover`/`under-controls`) is in place and
   the furigana button in the tab row still sits above it.
+- Upstream 0.1.26 moves plugin setup from Settings to a Plugins page in the
+  main window (`ui_plugins.go`, with Installed and Community tabs); the
+  settings window no longer lists plugins. The furigana work touches none of
+  it.
 - Pre-existing failure unrelated to this work:
   `go test ./internal/player -run TestPrevSkipsBack` fails on this Windows
   machine on `upstream/main` 0.1.25 alone too (reproduced 5/5 in a clean
-  worktree), so it is not from the merge.
+  worktree) and still fails on the 0.1.26 merge, so it is not from the merge.
 
 ## Branches
 
